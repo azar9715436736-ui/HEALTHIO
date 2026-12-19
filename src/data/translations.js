@@ -1,0 +1,521 @@
+export const LANGUAGES = [
+  { code: 'en', name: 'English', nativeName: 'English', dir: 'ltr' },
+  { code: 'ta', name: 'Tamil', nativeName: 'தமிழ்', dir: 'ltr' },
+  { code: 'hi', name: 'Hindi', nativeName: 'हिन्दी', dir: 'ltr' },
+  { code: 'te', name: 'Telugu', nativeName: 'తెలుగు', dir: 'ltr' },
+  { code: 'ml', name: 'Malayalam', nativeName: 'മലയാളം', dir: 'ltr' },
+  { code: 'kn', name: 'Kannada', nativeName: 'ಕನ್ನಡ', dir: 'ltr' },
+  { code: 'bn', name: 'Bengali', nativeName: 'বাংলা', dir: 'ltr' },
+  { code: 'mr', name: 'Marathi', nativeName: 'मराठी', dir: 'ltr' },
+  { code: 'es', name: 'Spanish', nativeName: 'Español', dir: 'ltr' },
+  { code: 'fr', name: 'French', nativeName: 'Français', dir: 'ltr' },
+  { code: 'ar', name: 'Arabic', nativeName: 'العربية', dir: 'rtl' },
+  { code: 'zh', name: 'Chinese', nativeName: '中文', dir: 'ltr' }
+];
+
+export const TRANSLATIONS = {
+  en: {
+    brandSubtitle: 'Clinical Health & AI Companion',
+    nav: {
+      dashboard: 'Health Overview',
+      hospitalMap: 'Hospital & Doctor Map',
+      bloodAlerts: 'Blood Donation Alerts',
+      reportAnalyzer: 'Report Analyzer',
+      dailyWellness: 'Daily Diet & Water',
+      pregnancyCare: 'Pregnancy Schedule',
+      medicines: 'Medicine Hub',
+      education: 'Health Education',
+      settings: 'Profile & Settings'
+    },
+    common: {
+      login: 'Sign In',
+      signup: 'Create Account',
+      signOut: 'Sign Out',
+      language: 'Language',
+      searchPlaceholder: 'Search medicines, hospitals, doctors, or symptoms...',
+      aiCopilot: 'AI Health Copilot',
+      openCopilot: 'Open AI Copilot',
+      saveChanges: 'Save Profile',
+      verifiedPortal: 'Verified Clinical Security • 256-Bit Encrypted'
+    },
+    auth: {
+      titleLogin: 'Clinical Member Sign In',
+      titleSignup: 'Register Official Health Profile',
+      subtitleLogin: 'Securely access your personal health portal, hospital map, blood alerts, and AI copilot.',
+      subtitleSignup: 'Complete your clinical profile including Blood Group, Age, Gender, Place & Address.',
+      fullName: 'Full Name',
+      email: 'Email Address',
+      password: 'Password',
+      bloodGroup: 'Blood Group',
+      age: 'Age',
+      gender: 'Gender',
+      place: 'City / Place',
+      address: 'Full Address',
+      male: 'Male',
+      female: 'Female',
+      other: 'Other'
+    }
+  },
+  ta: {
+    brandSubtitle: 'மருத்துவ ஆரோக்கியம் & AI உதவியாளர்',
+    nav: {
+      dashboard: 'ஆரோக்கிய சுருக்கம்',
+      hospitalMap: 'மருத்துவமனை & மருத்துவர் வரைபடம்',
+      bloodAlerts: 'இரத்த தான எச்சரிக்கைகள்',
+      reportAnalyzer: 'மருத்துவ அறிக்கை ஆய்வு',
+      dailyWellness: 'தினசரி உணவு & தண்ணீர்',
+      pregnancyCare: 'கர்ப்பகால அட்டவணை',
+      medicines: 'மருந்து தகவல் மையம்',
+      education: 'ஆரோக்கிய கல்வி',
+      settings: 'சுயவிவரம் & அமைப்புகள்'
+    },
+    common: {
+      login: 'உள்நுழைக',
+      signup: 'கணக்கு உருவாக்கு',
+      signOut: 'வெளியேறு',
+      language: 'மொழி',
+      searchPlaceholder: 'மருந்துகள், மருத்துவமனைகள், மருத்துவர்களைத் தேடுங்கள்...',
+      aiCopilot: 'AI ஆரோக்கிய உதவியாளர்',
+      openCopilot: 'AI உதவியாளரைத் திற',
+      saveChanges: 'சுயவிவரத்தை சேமி',
+      verifiedPortal: 'பாதுகாப்பான மருத்துவ தளம் • 256-பிட் குறியாக்கம்'
+    },
+    auth: {
+      titleLogin: 'அதிகாரப்பூர்வ உள்நுழைவு',
+      titleSignup: 'உங்கள் மருத்துவ சுயவிவரத்தை பதிவு செய்க',
+      subtitleLogin: 'உங்கள் ஆரோக்கிய அட்டவணை, மருத்துவமனை வரைபடம் மற்றும் இரத்த தான எச்சரிக்கைகளை அணுகவும்.',
+      subtitleSignup: 'இரத்த வகை, வயது, பாலினம், ஊர் மற்றும் முகவரியை நிரப்பவும்.',
+      fullName: 'முழுப் பெயர்',
+      email: 'மின்னஞ்சல் முகவரி',
+      password: 'கடவுச்சொல்',
+      bloodGroup: 'இரத்த வகை',
+      age: 'வயது',
+      gender: 'பாலினம்',
+      place: 'ஊர் / நகரம்',
+      address: 'முழு முகவரி',
+      male: 'ஆண்',
+      female: 'பெண்',
+      other: 'மற்றவை'
+    }
+  },
+  hi: {
+    brandSubtitle: 'क्लिनिकल स्वास्थ्य एवं AI साथी',
+    nav: {
+      dashboard: 'स्वास्थ्य सारांश',
+      hospitalMap: 'अस्पताल और डॉक्टर मानचित्र',
+      bloodAlerts: 'रक्तदान अलर्ट',
+      reportAnalyzer: 'रिपोर्ट विश्लेषण',
+      dailyWellness: 'दैनिक आहार और पानी',
+      pregnancyCare: 'गर्भावस्था अनुसूची',
+      medicines: 'दवा जानकारी केंद्र',
+      education: 'स्वास्थ्य शिक्षा',
+      settings: 'प्रोफ़ाइल और सेटिंग्स'
+    },
+    common: {
+      login: 'साइन इन करें',
+      signup: 'खाता बनाएं',
+      signOut: 'साइन आउट',
+      language: 'भाषा',
+      searchPlaceholder: 'दवाइयां, अस्पताल, डॉक्टर या लक्षण खोजें...',
+      aiCopilot: 'AI स्वास्थ्य कोपायलट',
+      openCopilot: 'AI कोपायलट खोलें',
+      saveChanges: 'प्रोफ़ाइल सहेजें',
+      verifiedPortal: 'सत्यापित क्लिनिकल सुरक्षा • 256-बिट एन्क्रिप्टेड'
+    },
+    auth: {
+      titleLogin: 'आधिकारिक सदस्य साइन इन',
+      titleSignup: 'स्वास्थ्य प्रोफ़ाइल पंजीकरण',
+      subtitleLogin: 'अपने स्वास्थ्य पोर्टल, अस्पताल मानचित्र, रक्तदान अलर्ट और AI सहायक तक पहुंचें।',
+      subtitleSignup: 'रक्त समूह, आयु, लिंग, स्थान और पूरा पता भरें।',
+      fullName: 'पूरा नाम',
+      email: 'ईमेल पता',
+      password: 'पासवर्ड',
+      bloodGroup: 'रक्त समूह',
+      age: 'आयु',
+      gender: 'लिंग',
+      place: 'शहर / स्थान',
+      address: 'पूरा पता',
+      male: 'पुरुष',
+      female: 'महिला',
+      other: 'अन्य'
+    }
+  },
+  te: {
+    brandSubtitle: 'క్లినికల్ ఆరోగ్యం & AI సహాయకుడు',
+    nav: {
+      dashboard: 'ఆరోగ్య సారాంశం',
+      hospitalMap: 'ఆసుపత్రి & డాక్టర్ మ్యాప్',
+      bloodAlerts: 'రక్తదాన హెచ్చరికలు',
+      reportAnalyzer: 'రిపోర్ట్ విశ్లేషణ',
+      dailyWellness: 'రోజువారీ ఆహారం & నీరు',
+      pregnancyCare: 'గర్భధారణ షెడ్యూల్',
+      medicines: 'మందుల కేంద్రం',
+      education: 'ఆరోగ్య విద్య',
+      settings: 'ప్రొఫైల్ & సెట్టింగ్స్'
+    },
+    common: {
+      login: 'సైన్ ఇన్',
+      signup: 'ఖాతా సృష్టించండి',
+      signOut: 'సైన్ అవుట్',
+      language: 'భాష',
+      searchPlaceholder: 'మందులు, ఆసుపత్రులు, డాక్టర్లను వెతకండి...',
+      aiCopilot: 'AI ఆరోగ్య కోపైలట్',
+      openCopilot: 'AI కోపైలట్ తెరవండి',
+      saveChanges: 'ప్రొఫైల్ సేవ్ చేయండి',
+      verifiedPortal: 'సురక్షిత క్లినికల్ పోర్టల్ • 256-బిట్ ఎన్‌క్రిప్షన్'
+    },
+    auth: {
+      titleLogin: 'అధికారిక సభ్యుల సైన్ ఇన్',
+      titleSignup: 'ఆరోగ్య ప్రొఫైల్ నమోదు',
+      subtitleLogin: 'మీ ఆరోగ్య పోర్టల్, ఆసుపత్రి మ్యాప్ మరియు రక్తదాన అలర్ట్‌లను యాక్సెస్ చేయండి.',
+      subtitleSignup: 'బ్లడ్ గ్రూప్, వయస్సు, లింగం, ఊరు మరియు చిరునామా నమోదు చేయండి.',
+      fullName: 'పూర్తి పేరు',
+      email: 'ఇమెయిల్ చిరునామా',
+      password: 'పాస్‌వర్డ్',
+      bloodGroup: 'బ్లడ్ గ్రూప్',
+      age: 'వయస్సు',
+      gender: 'లింగం',
+      place: 'నగరం / ప్రాంతం',
+      address: 'పూర్తి చిరునామా',
+      male: 'పురుషుడు',
+      female: 'స్త్రీ',
+      other: 'ఇతర'
+    }
+  },
+  ml: {
+    brandSubtitle: 'ക്ലിനിക്കൽ ആരോഗ്യ & AI സഹായി',
+    nav: {
+      dashboard: 'ആരോഗ്യ അവലോകനം',
+      hospitalMap: 'ആശുപത്രി & ഡോക്ടർ മാപ്പ്',
+      bloodAlerts: 'രക്തദാന അലേർട്ടുകൾ',
+      reportAnalyzer: 'റിപ്പോർട്ട് വിശകലനം',
+      dailyWellness: 'ദൈനംദിന ഭക്ഷണവും വെള്ളവും',
+      pregnancyCare: 'ഗർഭകാല ഷെഡ്യൂൾ',
+      medicines: 'മരുന്ന് വിവര കേന്ദ്രം',
+      education: 'ആരോഗ്യ വിദ്യാഭ്യാസം',
+      settings: 'പ്രൊഫൈൽ & ക്രമീകരണങ്ങൾ'
+    },
+    common: {
+      login: 'സൈൻ ഇൻ',
+      signup: 'അക്കൗണ്ട് തുടങ്ങുക',
+      signOut: 'സൈൻ ഔട്ട്',
+      language: 'ഭാഷ',
+      searchPlaceholder: 'മരുന്നുകൾ, ആശുപത്രികൾ, ഡോക്ടർമാരെ തിരയുക...',
+      aiCopilot: 'AI ഹെൽത്ത് കോപൈലറ്റ്',
+      openCopilot: 'AI കോപൈലറ്റ് തുറക്കുക',
+      saveChanges: 'പ്രൊഫൈൽ സേവ് ചെയ്യുക',
+      verifiedPortal: 'സുരക്ഷിത ക്ലിനിക്കൽ പോർട്ടൽ • 256-ബിറ്റ് എൻക്രിപ്ഷൻ'
+    },
+    auth: {
+      titleLogin: 'ഔദ്യോഗിക സൈൻ ഇൻ',
+      titleSignup: 'ആരോഗ്യ പ്രൊഫൈൽ രജിസ്ട്രേഷൻ',
+      subtitleLogin: 'നിങ്ങളുടെ ആരോഗ്യ വിവരങ്ങൾ, ആശുപത്രി മാപ്പ്, രക്തദാന അലേർട്ടുകൾ എന്നിവ കാണുക.',
+      subtitleSignup: 'രക്തഗ്രൂപ്പ്, പ്രായം, ലിംഗഭേദം, സ്ഥലം, വിലാസം എന്നിവ പൂരിപ്പിക്കുക.',
+      fullName: 'പൂർണ്ണ നാമം',
+      email: 'ഇമെയിൽ',
+      password: 'പാസ്‌വേഡ്',
+      bloodGroup: 'രക്തഗ്രൂപ്പ്',
+      age: 'പ്രായം',
+      gender: 'ലിംഗഭേദം',
+      place: 'സ്ഥലം / നഗരം',
+      address: 'പൂർണ്ണ വിലാസം',
+      male: 'പുരുഷൻ',
+      female: 'സ്ത്രീ',
+      other: 'മറ്റുള്ളവ'
+    }
+  },
+  kn: {
+    brandSubtitle: 'ಕ್ಲಿನಿಕಲ್ ಆರೋಗ್ಯ ಮತ್ತು AI ಸಹಾಯಕ',
+    nav: {
+      dashboard: 'ಆರೋಗ್ಯ ಅವಲೋಕನ',
+      hospitalMap: 'ಆಸ್ಪತ್ರೆ ಮತ್ತು ವೈದ್ಯರ ನಕ್ಷೆ',
+      bloodAlerts: 'ರಕ್ತದಾನ ಎಚ್ಚರಿಕೆಗಳು',
+      reportAnalyzer: 'ವರದಿ ವಿಶ್ಲೇಷಣೆ',
+      dailyWellness: 'ದೈನಂದಿನ ಆಹಾರ ಮತ್ತು ನೀರು',
+      pregnancyCare: 'ಗರ್ಭಾವಸ್ಥೆಯ ವೇಳಾಪಟ್ಟಿ',
+      medicines: 'ಔಷಧ ಕೇಂದ್ರ',
+      education: 'ಆರೋಗ್ಯ ಶಿಕ್ಷಣ',
+      settings: 'ಪ್ರೊಫೈಲ್ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು'
+    },
+    common: {
+      login: 'ಸೈನ್ ಇನ್',
+      signup: 'ಖಾತೆ ರಚಿಸಿ',
+      signOut: 'ಸೈನ್ ಔಟ್',
+      language: 'ಭಾಷೆ',
+      searchPlaceholder: 'ಔಷಧಗಳು, ಆಸ್ಪತ್ರೆಗಳು, ವೈದ್ಯರನ್ನು ಹುಡುಕಿ...',
+      aiCopilot: 'AI ಆರೋಗ್ಯ ಕೋಪೈಲಟ್',
+      openCopilot: 'AI ಕೋಪೈಲಟ್ ತೆರೆಯಿರಿ',
+      saveChanges: 'ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ',
+      verifiedPortal: 'ಸುರಕ್ಷಿತ ಕ್ಲಿನಿಕಲ್ ಪೋರ್ಟಲ್ • 256-ಬಿಟ್ ಎನ್‌ಕ್ರಿಪ್ಷನ್'
+    },
+    auth: {
+      titleLogin: 'ಅಧಿಕೃತ ಸದಸ್ಯರ ಸೈನ್ ಇನ್',
+      titleSignup: 'ಆರೋಗ್ಯ ಪ್ರೊಫೈಲ್ ನೋಂದಣಿ',
+      subtitleLogin: 'ನಿಮ್ಮ ಆರೋಗ್ಯ ಪೋರ್ಟಲ್, ಆಸ್ಪತ್ರೆ ನಕ್ಷೆ ಮತ್ತು ರಕ್ತದಾನ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಪ್ರವೇಶಿಸಿ.',
+      subtitleSignup: 'ರಕ್ತದ ಗುಂಪು, ವಯಸ್ಸು, ಲಿಂಗ, ಸ್ಥಳ ಮತ್ತು ವಿಳಾಸವನ್ನು ಭರ್ತಿ ಮಾಡಿ.',
+      fullName: 'ಪೂರ್ಣ ಹೆಸರು',
+      email: 'ಇಮೇಲ್ ವಿಳಾಸ',
+      password: 'ಪಾಸ್‌ವರ್ಡ್',
+      bloodGroup: 'ರಕ್ತದ ಗುಂಪು',
+      age: 'ವಯಸ್ಸು',
+      gender: 'ಲಿಂಗ',
+      place: 'ನಗರ / ಸ್ಥಳ',
+      address: 'ಪೂರ್ಣ ವಿಳಾಸ',
+      male: 'ಪುರುಷ',
+      female: 'ಮಹಿಳೆ',
+      other: 'ಇತರೆ'
+    }
+  },
+  bn: {
+    brandSubtitle: 'ক্লিনিক্যাল স্বাস্থ্য ও AI সহায়ক',
+    nav: {
+      dashboard: 'স্বাস্থ্য সারসংক্ষেপ',
+      hospitalMap: 'হাসপাতাল ও ডাক্তার মানচিত্র',
+      bloodAlerts: 'রক্তদান সতর্কতা',
+      reportAnalyzer: 'রিপোর্ট বিশ্লেষণ',
+      dailyWellness: 'দৈনিক খাদ্য ও জল',
+      pregnancyCare: 'গর্ভাবস্থার সময়সূচি',
+      medicines: 'ওষুধ তথ্য কেন্দ্র',
+      education: 'স্বাস্থ্য শিক্ষা',
+      settings: 'প্রোফাইল ও সেটিংস'
+    },
+    common: {
+      login: 'সাইন ইন',
+      signup: 'অ্যাকাউন্ট তৈরি করুন',
+      signOut: 'সাইন আউট',
+      language: 'ভাষা',
+      searchPlaceholder: 'ওষুধ, হাসপাতাল বা ডাক্তার খুঁজুন...',
+      aiCopilot: 'AI স্বাস্থ্য কোপাইলট',
+      openCopilot: 'AI কোপাইলট খুলুন',
+      saveChanges: 'প্রোফাইল সংরক্ষণ',
+      verifiedPortal: 'যাচাইকৃত ক্লিনিক্যাল সুরক্ষা • ২৫৬-বিট এনক্রিপ্টেড'
+    },
+    auth: {
+      titleLogin: 'অফিশিয়াল সাইন ইন',
+      titleSignup: 'স্বাস্থ্য প্রোফাইল নিবন্ধন',
+      subtitleLogin: 'আপনার স্বাস্থ্য পোর্টাল, হাসপাতালের মানচিত্র ও রক্তদানের সতর্কতা দেখুন।',
+      subtitleSignup: 'রক্তের গ্রুপ, বয়স, লিঙ্গ, স্থান এবং সম্পূর্ণ ঠিকানা লিখুন।',
+      fullName: 'পুরো নাম',
+      email: 'ইমেল ঠিকানা',
+      password: 'পাসওয়ার্ড',
+      bloodGroup: 'রক্তের গ্রুপ',
+      age: 'বয়স',
+      gender: 'লিঙ্গ',
+      place: 'শহর / স্থান',
+      address: 'সম্পূর্ণ ঠিকানা',
+      male: 'পুরুষ',
+      female: 'মহিলা',
+      other: 'অন্যান্য'
+    }
+  },
+  mr: {
+    brandSubtitle: 'क्लिनिकल आरोग्य व AI सहाय्यक',
+    nav: {
+      dashboard: 'आरोग्य आढावा',
+      hospitalMap: 'रुग्णालय व डॉक्टर नकाशा',
+      bloodAlerts: 'रक्तदान सूचना',
+      reportAnalyzer: 'रिपोर्ट विश्लेषण',
+      dailyWellness: 'दैनिक आहार व पाणी',
+      pregnancyCare: 'गर्भधारणा वेळापत्रक',
+      medicines: 'औषध माहिती केंद्र',
+      education: 'आरोग्य शिक्षण',
+      settings: 'प्रोफाइल व सेटिंग्ज'
+    },
+    common: {
+      login: 'साइन इन',
+      signup: 'खाते तयार करा',
+      signOut: 'साइन आउट',
+      language: 'भाषा',
+      searchPlaceholder: 'औषधे, रुग्णालये किंवा डॉक्टर शोधा...',
+      aiCopilot: 'AI आरोग्य कोपायलट',
+      openCopilot: 'AI कोपायलट उघडा',
+      saveChanges: 'प्रोफाइल जतन करा',
+      verifiedPortal: 'सुरक्षित क्लिनिकल पोर्टल • 256-बिट एन्क्रिप्शन'
+    },
+    auth: {
+      titleLogin: 'अधिकृत सदस्य साइन इन',
+      titleSignup: 'आरोग्य प्रोफाइल नोंदणी',
+      subtitleLogin: 'तुमचे आरोग्य वेळापत्रक, रुग्णालय नकाशा आणि रक्तदान सूचना पहा.',
+      subtitleSignup: 'रक्तगट, वय, लिंग, ठिकाण आणि संपूर्ण पत्ता भरा.',
+      fullName: 'पूर्ण नाव',
+      email: 'ईमेल पत्ता',
+      password: 'पासवर्ड',
+      bloodGroup: 'रक्तगट',
+      age: 'वय',
+      gender: 'लिंग',
+      place: 'शहर / ठिकाण',
+      address: 'संपूर्ण पत्ता',
+      male: 'पुरुष',
+      female: 'स्त्री',
+      other: 'इतर'
+    }
+  },
+  es: {
+    brandSubtitle: 'Salud Clínica y Compañero IA',
+    nav: {
+      dashboard: 'Resumen de Salud',
+      hospitalMap: 'Mapa de Hospitales y Médicos',
+      bloodAlerts: 'Alertas de Donación de Sangre',
+      reportAnalyzer: 'Analizador de Informes',
+      dailyWellness: 'Dieta Diaria y Agua',
+      pregnancyCare: 'Agenda de Embarazo',
+      medicines: 'Centro de Medicamentos',
+      education: 'Educación en Salud',
+      settings: 'Perfil y Ajustes'
+    },
+    common: {
+      login: 'Iniciar Sesión',
+      signup: 'Crear Cuenta',
+      signOut: 'Cerrar Sesión',
+      language: 'Idioma',
+      searchPlaceholder: 'Buscar medicamentos, hospitales, médicos...',
+      aiCopilot: 'Copiloto IA de Salud',
+      openCopilot: 'Abrir Copiloto IA',
+      saveChanges: 'Guardar Perfil',
+      verifiedPortal: 'Seguridad Clínica Verificada • Cifrado 256-Bit'
+    },
+    auth: {
+      titleLogin: 'Acceso Clínico Oficial',
+      titleSignup: 'Registrar Perfil Clínico',
+      subtitleLogin: 'Accede a tu portal de salud, mapa de especialistas, alertas de sangre y copiloto IA.',
+      subtitleSignup: 'Completa grupo sanguíneo, edad, género, ciudad y dirección.',
+      fullName: 'Nombre Completo',
+      email: 'Correo Electrónico',
+      password: 'Contraseña',
+      bloodGroup: 'Grupo Sanguíneo',
+      age: 'Edad',
+      gender: 'Género',
+      place: 'Ciudad / Lugar',
+      address: 'Dirección Completa',
+      male: 'Masculino',
+      female: 'Femenino',
+      other: 'Otro'
+    }
+  },
+  fr: {
+    brandSubtitle: 'Santé Clinique & Compagnon IA',
+    nav: {
+      dashboard: 'Aperçu Santé',
+      hospitalMap: 'Carte Hôpitaux & Médecins',
+      bloodAlerts: 'Alertes Don de Sang',
+      reportAnalyzer: 'Analyse de Rapports',
+      dailyWellness: 'Alimentation & Eau',
+      pregnancyCare: 'Suivi de Grossesse',
+      medicines: 'Centre Médicaments',
+      education: 'Éducation Santé',
+      settings: 'Profil & Paramètres'
+    },
+    common: {
+      login: 'Connexion',
+      signup: 'Créer un Compte',
+      signOut: 'Déconnexion',
+      language: 'Langue',
+      searchPlaceholder: 'Rechercher médicaments, hôpitaux, médecins...',
+      aiCopilot: 'Copilote Santé IA',
+      openCopilot: 'Ouvrir Copilote IA',
+      saveChanges: 'Enregistrer le Profil',
+      verifiedPortal: 'Sécurité Clinique Vérifiée • Chiffrement 256-Bit'
+    },
+    auth: {
+      titleLogin: 'Connexion Clinique Officielle',
+      titleSignup: 'Créer Votre Profil Santé',
+      subtitleLogin: 'Accédez à votre portail santé, carte des hôpitaux, alertes don du sang et copilote IA.',
+      subtitleSignup: 'Renseignez groupe sanguin, âge, genre, ville et adresse.',
+      fullName: 'Nom Complet',
+      email: 'Adresse E-mail',
+      password: 'Mot de Passe',
+      bloodGroup: 'Groupe Sanguin',
+      age: 'Âge',
+      gender: 'Genre',
+      place: 'Ville / Lieu',
+      address: 'Adresse Complète',
+      male: 'Homme',
+      female: 'Femme',
+      other: 'Autre'
+    }
+  },
+  ar: {
+    brandSubtitle: 'رفيق الصحة السريرية والذكاء الاصطناعي',
+    nav: {
+      dashboard: 'نظرة عامة صحية',
+      hospitalMap: 'خريطة المستشفيات والأطباء',
+      bloodAlerts: 'تنبيهات التبرع بالدم',
+      reportAnalyzer: 'محلل التقارير الطبية',
+      dailyWellness: 'النظام الغذائي والماء اليومي',
+      pregnancyCare: 'جدول الحمل والأنشطة',
+      medicines: 'مركز الأدوية',
+      education: 'التثقيف الصحي',
+      settings: 'الملف الشخصي والإعدادات'
+    },
+    common: {
+      login: 'تسجيل الدخول',
+      signup: 'إنشاء حساب',
+      signOut: 'تسجيل الخروج',
+      language: 'اللغة',
+      searchPlaceholder: 'ابحث عن الأدوية أو المستشفيات أو الأطباء...',
+      aiCopilot: 'مساعد الصحة الذكي',
+      openCopilot: 'افتح المساعد الذكي',
+      saveChanges: 'حفظ الملف',
+      verifiedPortal: 'بوابة سريرية موثقة • تشفير 256 بت'
+    },
+    auth: {
+      titleLogin: 'تسجيل الدخول الرسمي',
+      titleSignup: 'تسجيل الملف الصحي',
+      subtitleLogin: 'ادخل إلى بوابتك الصحية وخريطة المستشفيات وتنبيهات التبرع بالدم.',
+      subtitleSignup: 'أدخل فصيلة الدم والعمر والجنس والمدينة والعنوان.',
+      fullName: 'الاسم الكامل',
+      email: 'البريد الإلكتروني',
+      password: 'كلمة المرور',
+      bloodGroup: 'فصيلة الدم',
+      age: 'العمر',
+      gender: 'الجنس',
+      place: 'المدينة / المكان',
+      address: 'العنوان الكامل',
+      male: 'ذكر',
+      female: 'أنثى',
+      other: 'آخر'
+    }
+  },
+  zh: {
+    brandSubtitle: '临床健康与 AI 助手',
+    nav: {
+      dashboard: '健康总览',
+      hospitalMap: '医院与专家地图',
+      bloodAlerts: '献血警报网络',
+      reportAnalyzer: '医疗报告分析',
+      dailyWellness: '每日饮食与饮水',
+      pregnancyCare: '孕期日程与活动',
+      medicines: '药物安全中心',
+      education: '健康科普',
+      settings: '个人资料与设置'
+    },
+    common: {
+      login: '登录',
+      signup: '创建账户',
+      signOut: '退出登录',
+      language: '语言',
+      searchPlaceholder: '搜索药物、医院、专科医生或症状...',
+      aiCopilot: 'AI 健康副驾驶',
+      openCopilot: '打开 AI 助手',
+      saveChanges: '保存资料',
+      verifiedPortal: '已验证临床安全 • 256位加密'
+    },
+    auth: {
+      titleLogin: '官方临床门户登录',
+      titleSignup: '注册个人健康档案',
+      subtitleLogin: '访问您的健康日程、专科医院地图、献血警报与 AI 助手。',
+      subtitleSignup: '请填写血型、年龄、性别、城市和详细地址。',
+      fullName: '姓名',
+      email: '电子邮箱',
+      password: '密码',
+      bloodGroup: '血型',
+      age: '年龄',
+      gender: '性别',
+      place: '城市 / 地区',
+      address: '详细地址',
+      male: '男',
+      female: '女',
+      other: '其他'
+    }
+  }
+};
